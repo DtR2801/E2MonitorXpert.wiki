@@ -4,7 +4,8 @@ Interview vragen:
 
 
 Algemeen
--	Zijn er bepaalde workflows of processen die je wilt automatiseren?
+-	Zijn er bepaalde workflows of processen die je wilt automatiseren? (worden er regelmatig gegevens handmatig ingevoerd in een systeem? of automatisch gegevens importeren vanuit een ander bestand)
+
 -	- Moet het system ook historische gegevens opslaan of alleen real-time, of beide?
 Veiligheid 
 -	Zijn er specifieke beveiligings maatregelen nodig?
@@ -25,6 +26,6 @@ Extra
 
 - Wat is er nodig?
 
-- Wat is de huidige stand van zaken? Wat ontbreekt er/vergt verbetering?
+- (Wat is de huidige stand van zaken? Wat ontbreekt er/vergt verbetering) 
 
 
