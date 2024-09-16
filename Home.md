@@ -1,0 +1,21 @@
+Welcome to the E2MonitorXpert wiki!
+
+Interview vragen: 
+
+
+Algemeen
+-	Zijn er bepaalde workflows of processen die je wilt automatiseren?
+-	- Moet het system ook historische gegevens opslaan of alleen real-time, of beide?
+Veiligheid 
+-	Zijn er specifieke beveiligings maatregelen nodig?
+-	Hoe wil je het toegangsrechten beheart worden? 
+-	Hoe wil je het beheer van het system wordt beheerd
+
+
+Extra
+-	 Heb je specifieke wensen voor het gebruikersinterface?
+-	Zijn er beperkingen die we rekening mee moeten houden? Zoals integratie met bestaande tools?
+-	-Hoeveel gebruikers verwacht je dat het system zullen gebruiker? 
+-	Hoeveel gebruikers verwacht je dat op het zelfde moment het system gebruiken?
+
+
