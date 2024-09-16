@@ -21,5 +21,8 @@ Vaardigheden van het medewerkers die ingezet worden per centrales.
 
 ----------------------------------------------------------------------------------------------------------------
 
+Soorten gebruikers: Upper-management, management, planning, technici, klantenservice. 
+_Elk met eigen samenstelling van overzicht. (Soort Master-overzicht voor Hoger-management, centrale-specifiek voor centrale-management &c)_
+
 
 
