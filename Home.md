@@ -16,7 +16,7 @@ Veiligheid
 
 Extra
 -	 Heb je specifieke wensen voor het gebruikersinterface? (moet de interface minimalistisch zijn of gedetailleerd)
-    - heeft u al een design dat u wilt toepassen voor de interface (gebruiker en admin)?
+--heeft u al een design dat u wilt toepassen voor de interface (gebruiker en admin)?
 -	Zijn er beperkingen die we rekening mee moeten houden? Zoals integratie met bestaande tools?
 -	-Hoeveel gebruikers verwacht je dat het system zullen gebruiker? 
 -	Hoeveel gebruikers verwacht je dat op het zelfde moment het system gebruiken?
