@@ -8,8 +8,9 @@ Algemeen
 
 -	- Moet het system ook historische gegevens opslaan of alleen real-time, of beide?
 Veiligheid 
--	Zijn er specifieke beveiligings maatregelen nodig?  Zoals 2FA
--	Hoe wil je het toegangsrechten beheart worden? 
+-	Zijn er specifieke beveiligings maatregelen nodig?  gevoelige of vertrouwelijke informatie (zoals persoonsgegevens, financiële gegevens of bedrijfsgeheimen) die beschermd moet worden?
+
+-	Hoe wil je het toegangsrechten beheart worden? 2FA, admins, Role-based access control (RBAC
 -	Hoe wil je het beheer van het system wordt beheerd
 
 
