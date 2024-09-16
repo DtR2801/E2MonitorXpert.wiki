@@ -2,12 +2,12 @@ E2
 
 INTERVIEW ANTWOORDEN 
 
-Antwoord invterviouw vragn.
-60 70 strongen per week.
-Dashboard waar alles onder elkaar staan.
+Antwoord invterview vragen.
+60 70 storingen per week.
+Dashboard waar alles onder elkaar staat.
 
-Er bestaat al stysteem die error/storing leest .
-Er moet een integratie komen.
+Er bestaat al een stysteem dat errors/storingen laat uitlezen.
+Dat moet geïntegreerd worden.
 
 Interface? .
 Gebruikers interface, hogere management meer geetaileerd.
@@ -16,8 +16,8 @@ Afhandeling: verslag na ieder strong, dus status van storing bijohouden (opgelos
 Beveilingsmaatregelen:  docmumantie voor teschnishce dienst beschikbaar.
 Specfiek gedeeld,
 Hischegegevens opslaan.
-Bekend storingen bovenaan zetten?.
-Vaardigheden van het medewerkers die ingezet worden per centrales.
+Bekende storingen bovenaan zetten?.
+Vaardigheden van het medewerkers die ingezet worden per centrale.
 
 ----------------------------------------------------------------------------------------------------------------
 
