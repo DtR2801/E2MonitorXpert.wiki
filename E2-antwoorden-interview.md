@@ -2,8 +2,8 @@ E2
 
 INTERVIEW ANTWOORDEN 
 
-Antwoord invterviouw vragn
-60 70 strongen per week
+Antwoord invterviouw vragn.
+60 70 strongen per week.
 Dashboard waar alles onder elkaar staan
 
 Er bestaat al stysteem die error/storing leest 
