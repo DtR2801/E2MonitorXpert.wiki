@@ -19,3 +19,12 @@ Extra
 -	Hoeveel gebruikers verwacht je dat op het zelfde moment het system gebruiken?
 
 
+- Wat is MonitorXpert?
+
+- Wat doet het?
+
+- Wat is er nodig?
+
+- Wat is de huidige stand van zaken? Wat ontbreekt er/vergt verbetering?
+
+
