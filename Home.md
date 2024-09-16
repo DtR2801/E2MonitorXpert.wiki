@@ -8,7 +8,7 @@ Algemeen
 
 -	- Moet het system ook historische gegevens opslaan of alleen real-time, of beide?
 Veiligheid 
--	Zijn er specifieke beveiligings maatregelen nodig?
+-	Zijn er specifieke beveiligings maatregelen nodig?  Zoals 2FA
 -	Hoe wil je het toegangsrechten beheart worden? 
 -	Hoe wil je het beheer van het system wordt beheerd
 
