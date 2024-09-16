@@ -11,7 +11,7 @@ Veiligheid
 -	Zijn er specifieke beveiligings maatregelen nodig?  gevoelige of vertrouwelijke informatie (zoals persoonsgegevens, financiële gegevens of bedrijfsgeheimen) die beschermd moet worden?
 
 -	Hoe wil je het toegangsrechten beheart worden? 2FA, admins, Role-based access control (RBAC
--	Hoe wil je het beheer van het system wordt beheerd
+-	Hoe wil je het beheer van het system wordt beheerd (Wie is verantwoordelijk voor het uitvoeren van updates aan het systeem)
 
 
 Extra
